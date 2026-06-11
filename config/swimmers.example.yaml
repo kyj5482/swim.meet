@@ -1,0 +1,11 @@
+# 이 파일을 swimmers.yaml 로 복사한 뒤 실제 정보로 채워 주세요.
+# swimmers.yaml 은 .gitignore 에 포함되어 저장소에 올라가지 않습니다.
+swimmers:
+  - id: child1
+    names: ["Hong Gildong", "홍길동", "Gildong Hong", "Hong, Gildong"]  # 표기 변형 모두
+    birth_year: 2015          # 생년 기준 매칭 (대회 연도 - 생년 = 나이로 검증)
+    team: "ABC Swim Club"     # 선택
+    display_name: "홍길동"     # 페이지에 표기할 이름 (생략 시 names[0])
+  - id: child2
+    names: ["Hong Gilsun", "홍길순"]
+    birth_year: 2017

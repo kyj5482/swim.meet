@@ -1,0 +1,13 @@
+# 개인정보 / 원본 자료 — 공개 저장소에 올리지 않음
+input/*
+!input/.gitkeep
+config/swimmers.yaml
+
+# 로컬 빌드 산출물 (배포는 GitHub Actions 가 수행)
+site/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

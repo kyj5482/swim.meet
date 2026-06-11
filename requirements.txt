@@ -1,0 +1,10 @@
+pdfplumber>=0.11
+PyYAML>=6.0
+markdown>=3.5
+
+# 선택: 스캔(이미지) PDF OCR 폴백
+# pytesseract
+# pdf2image
+
+# 선택: LLM 보강 추출 (src/swimmeet/llm_extract.py)
+# anthropic
